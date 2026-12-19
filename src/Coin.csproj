@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Coin</PackageProjectUrl>
     <PackageId>Coin</PackageId>
     <Description>Multi-currency money: immutable Money value type, conversion via IExchangeRateProvider, extensible per-country tax/VAT rules.</Description>
+    <PackageTags>dotnet;csharp;money;currency;vat;tax;finance</PackageTags>
     <RootNamespace>Coin</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
