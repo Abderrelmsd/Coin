@@ -6,6 +6,7 @@ All notable changes to Coin are recorded here. The format follows [Keep a Change
 
 ### Changed
 
+- Package version raised to 0.1.1 so the `Abderrelmsd.` package can be published to nuget.org; the code is unchanged.
 - NuGet package ID is now `Abderrelmsd.Coin` (the `Abderrelmsd.` prefix avoids clashes on nuget.org). Namespaces and assembly names are unchanged. Packages come from nuget.org, so the GitHub Packages feed and its sign-in are gone from `nuget.config` and CI.
 
 ### Added
