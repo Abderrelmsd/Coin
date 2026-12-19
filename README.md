@@ -7,7 +7,7 @@ Use it wherever code touches prices, totals, invoices or taxes.
 ## Install
 
 ```bash
-dotnet add package abderrelmsd.Coin
+dotnet add package Abderrelmsd.Coin
 ```
 
 ## Quick start
